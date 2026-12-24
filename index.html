@@ -1,72 +1,43 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#000000" />
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
   <title>Thank You for Visiting</title>
-  <meta
-    name="description"
-    content="A quiet closing page."
-  />
-
-  <script src="config.js"></script>
-  <link rel="stylesheet" href="styles.css?v=footer-reveal-20261119" />
+  <link rel="stylesheet" href="./styles-mobile-fix.css?v=5">
+  <script defer src="./config.js"></script>
+  <script defer src="./script.js"></script>
 </head>
-
 <body>
-  <main class="retirement-page" aria-label="Quiet Letter retirement page">
-    <div class="artwork-stage">
-    <img
-      class="retirement-image"
-      src="assets/final-background.jpg?v=2"
-      alt="Thank you for visiting. This page was once part of a very personal chapter of my life. That chapter has now come to a peaceful close. I am grateful for the memories, the lessons, and the people who shaped the person I am today. May we all find peace, healing, and happiness as we continue our own journeys. Take care. — Daniel"
-    />
-
-    <div class="final-blackout" aria-hidden="true"></div>
-    </div>
+  <main class="retirement-page">
+    <section class="artwork-stage" aria-label="Thank You for Visiting">
+      <img class="retirement-image" src="./assets/final-background.jpg" alt="Thank You for Visiting — Some stories become art. These pieces remain.">
+      <div class="final-blackout" aria-hidden="true"></div>
+    </section>
   </main>
-  <footer class="keepsake-footer" aria-label="Art that remains">
+  <footer class="keepsake-footer">
     <p class="footer-introduction">Some stories become art. These pieces remain.</p>
-    <nav class="keepsake-links" aria-label="Songs and memories">
-      <a class="keepsake-link song-link" href="#song-url-needed" aria-label="I'll Love You From Here — Original Song on YouTube">
-        <img class="platform-icon" src="assets/youtube.svg" alt="" width="20" height="20" />
+    <nav class="keepsake-links" aria-label="Keepsakes">
+      <a class="keepsake-link song-link" href="#song-notice" target="_blank" rel="noopener noreferrer">
+        <img class="platform-icon" src="./assets/youtube.svg" alt="">
         <span class="link-copy"><span class="link-title">I'll Love You From Here</span><span class="link-subtitle">ORIGINAL SONG</span></span>
       </a>
-      <a class="keepsake-link pinterest-link" href="#pinterest-board-url-needed" aria-label="In His Time — Visual Journey, entire Pinterest board">
-        <img class="platform-icon" src="assets/pinterest.svg" alt="" width="20" height="20" />
+      <a class="keepsake-link pinterest-link" href="#pinterest-notice" target="_blank" rel="noopener noreferrer">
+        <img class="platform-icon" src="./assets/pinterest.svg" alt="">
         <span class="link-copy"><span class="link-title">In His Time</span><span class="link-subtitle">VISUAL JOURNEY</span></span>
       </a>
     </nav>
   </footer>
-
-  <noscript>
-    <style>
-      .retirement-image {
-        opacity: 1 !important;
-        animation: none !important;
-      }
-
-      .final-blackout {
-        display: none !important;
-      }
-    </style>
-  </noscript>
-
-  <dialog id="song-url-needed" class="url-notice" aria-labelledby="song-notice-title">
-    <h1 id="song-notice-title">I'll Love You From Here</h1>
+  <dialog class="url-notice" id="song-notice">
+    <h1>I'll Love You From Here</h1>
     <p>The song or video link has not been added yet.</p>
     <form method="dialog"><button>Close</button></form>
   </dialog>
-  <dialog id="pinterest-board-url-needed" class="url-notice" aria-labelledby="board-notice-title">
-    <h1 id="board-notice-title">In His Time</h1>
+  <dialog class="url-notice" id="pinterest-notice">
+    <h1>In His Time</h1>
     <p>The Pinterest countdown board link has not been added yet.</p>
     <form method="dialog"><button>Close</button></form>
   </dialog>
-  <!-- Cloudflare: preserve automatic Web Analytics injection on the existing
-       site. This source contained no manual beacon or analytics token. -->
-  <script src="script.js"></script>
-  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "fe39ea5b54634ebaba4fce02b7535262"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
